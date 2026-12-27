@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Customer Bill — Ladywear Collection</title>
+<style>
+:root{--ink:#24211f;--muted:#77716b;--gold:#b79a62;--gold2:#e7d9bc;--paper:#fffefa;--wash:#f5f2eb;--line:#e9e3d8;--rose:#925c68}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wash);color:var(--ink);font:13px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;padding:22px}
+.wrap{max-width:720px;margin:18px auto}
+.paper{background:var(--paper);border:1px solid var(--gold2);border-radius:18px;padding:26px 30px;box-shadow:0 18px 55px #342b1b12}
+.brand{display:flex;align-items:center;gap:15px;padding-bottom:17px;border-bottom:1px solid var(--gold2)}
+.logo{width:66px;height:66px;flex:0 0 66px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#292522,#111);color:#e7d5ad;position:relative}
+.logo:before{content:"";position:absolute;inset:5px;border:1px solid #b79a6280;border-radius:50%}
+.logo span{font-family:Georgia,serif;font-size:27px;letter-spacing:-3px;padding-right:3px}
+.brand h1{font:600 21px/1.15 Georgia,"Times New Roman",serif;letter-spacing:1.1px;margin:0;color:#28231e}
+.brand strong{display:block;font-size:10px;letter-spacing:3px;color:#96794a;margin-top:6px}
+.brand .tagline{font-size:10px;color:var(--muted);margin-top:5px;letter-spacing:.5px}
+.invoice-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:19px 0 12px}
+.invoice-head h2{font:600 18px Georgia,serif;margin:0}
+.invoice-head span{font-size:10px;letter-spacing:1.4px;color:var(--gold);font-weight:700}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;background:#f8f5ef;border:1px solid #eee7db;border-radius:10px;padding:11px 12px;margin:0 0 17px;font-size:11px}
+.meta div{min-width:0;overflow-wrap:anywhere}.meta b{display:block;color:#8a8176;font-size:9px;text-transform:uppercase;letter-spacing:.7px;margin-bottom:3px}.meta span{font-weight:650}
+.tablewrap{width:100%}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11px}
+th{background:#2a2723;color:#f8f2e7;padding:9px 8px;text-align:left;font-size:9px;letter-spacing:.8px;text-transform:uppercase;font-weight:650}
+th:first-child{border-radius:7px 0 0 7px;width:43%}th:nth-child(2){width:10%;text-align:center}th:nth-child(3){width:23%}th:last-child{width:24%;text-align:right;border-radius:0 7px 7px 0}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+td:nth-child(2){text-align:center}td:nth-child(3){font-size:10px;line-height:1.5}td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.old{color:#aaa;text-decoration:line-through;display:block;font-size:9px}.sell{color:var(--rose);font-weight:700;display:block}
+.totals{width:min(100%,310px);margin:15px 0 0 auto;font-size:11px}
+.line{display:flex;justify-content:space-between;gap:14px;padding:6px 8px}.line b{white-space:nowrap}
+.discount{background:#f7f0e9;border:1px solid #e8ddcc;border-radius:7px;color:#805f36;margin:4px 0;font-weight:700}
+.grand{background:#292622;color:#fff9ee;border-radius:8px;padding:11px 10px;font-size:15px;margin:6px 0}
+.policy{margin-top:19px;padding:12px 14px;background:#f8f5ef;border:1px solid #e8dfcf;border-radius:9px}
+.policy h2{margin:0 0 6px;color:#80663e;font-size:10px;letter-spacing:1.2px}
+.policy ol{margin:0;padding-left:17px;color:#5e5851;font-size:10px}.policy li{margin:4px 0}.tag{font-weight:750;color:#76513f}
+.thanks{text-align:center;margin-top:18px;padding-top:14px;border-top:1px solid var(--gold2)}
+.thanks strong{font:600 16px Georgia,serif;color:#80663e;letter-spacing:.3px}
+.thanks div{font-size:10px;color:var(--muted);margin-top:4px}
+.actions{display:flex;gap:10px;margin:14px 0}.actions button{flex:1;border:1px solid #292622;border-radius:9px;padding:11px 13px;font-weight:650;background:#292622;color:#fff;font-size:12px;cursor:pointer}.actions button.secondary{background:transparent;color:#292622;border-color:#b9a77f}
+.status{text-align:center;padding:50px 18px;color:#746d64}.status h2{color:#292622}
+.expiry{text-align:center;color:#81796f;font-size:10px;margin-top:11px}
+@media(max-width:560px){body{padding:8px}.wrap{margin:6px auto}.paper{padding:16px 13px;border-radius:13px}.brand{gap:11px;padding-bottom:13px}.logo{width:52px;height:52px;flex-basis:52px}.logo span{font-size:22px}.brand h1{font-size:17px;letter-spacing:.6px}.brand strong{font-size:9px;letter-spacing:2px}.brand .tagline{font-size:9px}.invoice-head{margin:14px 0 9px}.invoice-head h2{font-size:16px}.meta{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px;font-size:10px;margin-bottom:12px}table{font-size:10px}th{padding:8px 5px;font-size:8px}td{padding:8px 5px}th:first-child{width:39%}th:nth-child(2){width:10%}th:nth-child(3){width:25%}th:last-child{width:26%}td:nth-child(3){font-size:9px}td:last-child{font-size:10px}.totals{font-size:10px}.grand{font-size:14px}.policy{margin-top:15px;padding:10px 11px}.policy ol{font-size:9px}.thanks strong{font-size:14px}.actions button{padding:10px 7px;font-size:11px}}
+@media print{body{background:#fff;padding:0}.wrap{margin:0;max-width:none}.paper{border:0;box-shadow:none;border-radius:0;padding:7mm}.actions,.expiry{display:none!important}.brand{break-inside:avoid}.meta,.policy,.totals{break-inside:avoid}table{font-size:10px}th,td{padding:7px 6px}}
+</style></head><body><div class="wrap"><div id="content" class="paper"><div class="status">Loading your bill…</div></div><div class="actions" id="actions" hidden><button onclick="window.print()">Download / Save PDF</button><button class="secondary" onclick="window.print()">Print Bill</button></div><div class="expiry" id="expiry"></div></div>
+<script type="module">
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
+import {getFirestore,doc,getDoc} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
+const firebaseConfig={apiKey:'AIzaSyCXskxp0w8tAljV-6mCz-FN5sCuJagFpN4',authDomain:'ladywear-collection-c9284.firebaseapp.com',projectId:'ladywear-collection-c9284',storageBucket:'ladywear-collection-c9284.firebasestorage.app',messagingSenderId:'276056105346',appId:'1:276056105346:web:e54c9912b066032691ef9b',measurementId:'G-Z863Y8GPSV'};
+const db=getFirestore(initializeApp(firebaseConfig));
+const el=document.getElementById('content');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>'₹'+(Number(v)||0).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+function fail(title,msg){el.innerHTML=`<div class="status"><h2>${title}</h2><p>${msg}</p><p>Please contact Ladywear Collection for a copy of your bill.</p></div>`}
+async function load(){const token=new URLSearchParams(location.search).get('t');if(!token||!/^[a-f0-9]{64}$/.test(token)){fail('Invalid bill link','This bill link is not valid.');return}
+ try{const snap=await getDoc(doc(db,'sharedBills',token));if(!snap.exists()){fail('Bill link unavailable','This bill link has expired or is unavailable.');return}const data=snap.data(),expiry=data.expiresAt?.toDate?.();if(!expiry||expiry.getTime()<=Date.now()){fail('Bill link expired','This bill link was valid for 15 days and has now expired.');return}const b=data.bill;if(!b||!Array.isArray(b.items)){fail('Bill unavailable','We could not read this bill.');return}
+ el.innerHTML=`<div class="brand"><div class="logo" aria-label="Ladywear monogram"><span>LW</span></div><div><h1>LADYWEAR COLLECTION</h1><strong>SALES INVOICE</strong><div style="color:#666;font-size:12px;margin-top:5px">Comfort • Style • You</div></div></div><div class="invoice-head"><h2>Customer Invoice</h2><span>THANK YOU FOR CHOOSING US</span></div><div class="meta"><div><b>Invoice number</b><span>${esc(b.id)}</span></div><div><b>Invoice date</b><span>${esc(b.date)}</span></div><div><b>Served by</b><span>${esc(b.soldBy||'-')}</span></div><div><b>Customer</b><span>${esc(b.customer||'Walk-in customer')}</span></div></div><div class="tablewrap"><table><thead><tr><th>Item</th><th>Qty</th><th>MRP / Sell</th><th>Amount</th></tr></thead><tbody>${b.items.map(x=>`<tr><td>${esc(x.name)}</td><td>${Number(x.qty)||0}</td><td><span class="old">${money(x.originalPrice??x.price)}</span><br><span class="sell">${money(x.price)}</span></td><td>${money(x.amount)}</td></tr>`).join('')}</tbody></table></div><div class="totals"><div class="line"><span>Original total</span><b>${money(b.subtotal)}</b></div><div class="line discount"><span>TOTAL DISCOUNT</span><b>${money(b.discount)}</b></div><div class="line grand"><span>PAID TOTAL</span><span>${money(b.total)}</span></div><div class="line"><span>Payment</span><b>${esc(b.method)}</b></div>${b.method==='Split'?`<div class="line"><span>Cash</span><b>${money(b.parts?.cash)}</b></div><div class="line"><span>Online</span><b>${money(b.parts?.online)}</b></div><div class="line"><span>Card</span><b>${money(b.parts?.card)}</b></div>`:''}</div>${b.note?`<p>${esc(b.note)}</p>`:''}<div class="policy"><h2>EXCHANGE & REFUND POLICY</h2><ol><li>Show this bill on the counter for exchange.</li><li>No exchange on Sunday.</li><li>Refund will be provided only in selected cases.</li><li class="tag">STRICT TAG POLICY - NO EXCHANGE: IF THE PRODUCT TAG IS BROKEN, TORN, REMOVED OR DAMAGED FOR ANY REASON, THE PRODUCT WILL NOT BE ELIGIBLE FOR EXCHANGE. NO EXCEPTIONS. COUNTER STAFF CANNOT AUTHORIZE AN EXCHANGE.</li></ol></div><div class="thanks"><strong>THANK YOU FOR SHOPPING WITH US!</strong><div style="font-size:12px;color:#555;margin-top:5px">We truly appreciate your visit. Please visit again.</div></div>`;
+ document.getElementById('actions').hidden=false;document.getElementById('expiry').textContent='This secure bill link expires on '+expiry.toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'})+'.';
+ }catch(err){console.error(err);fail('Unable to open bill','Please check your internet connection and try again.')}}
+load();
+</script></body></html>
